@@ -1,0 +1,5 @@
+/target/
+/minikube-linux-amd64
+/kubectl
+/docker-compose.yml
+/docker-compose.yml.bak
